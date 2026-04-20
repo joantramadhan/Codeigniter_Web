@@ -49,7 +49,7 @@ Implementasi:
 
 📸 Screenshot:
 > <img width="928" height="545" alt="image" src="https://github.com/user-attachments/assets/c0dc463e-7a13-48a1-ae8e-ed9fa615acbb" />
-> <img width="1833" height="1074" alt="image" src="https://github.com/user-attachments/assets/30873fa2-dafc-4da6-83a2-419c6b8c2602" />
+> <img width="1851" height="889" alt="image" src="https://github.com/user-attachments/assets/5e0be1e4-9b0a-4443-9ba7-0fedcf9d2edd" />
 
 
 ---
@@ -62,7 +62,9 @@ Fitur yang dibuat:
 - Menampilkan artikel terbaru di sidebar :contentReference[oaicite:2]{index=2}  
 
 📸 Screenshot:
-> <img width="1828" height="1104" alt="image" src="https://github.com/user-attachments/assets/3e6ba084-25e3-4972-8852-db84001c996a" />
+> <img width="891" height="593" alt="image" src="https://github.com/user-attachments/assets/5fec23e1-913e-4680-a70a-10189cdccbcc" />
+> <img width="1828" height="1097" alt="image" src="https://github.com/user-attachments/assets/055c37cb-feca-4433-a3d6-f194c85cba3a" />
+
 
 
 ---
